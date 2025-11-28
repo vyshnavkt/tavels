@@ -1,0 +1,130 @@
+/* 🌆 Gallery Main Container */
+.gallery {
+  background-color: rgb(200, 200, 224);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.gallery h1 {
+  margin-bottom: 40px;
+  font-size: 36px;
+  color: #333;
+}
+
+/* 🎥 Popular Section (Images + Videos) */
+.popular {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.popular img {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.popular img:hover {
+  transform: scale(1.03);
+}
+
+/* 🎬 Gallery Video Section */
+.gallery-video {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 10px;
+  margin: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* 🏙️ City Grid */
+.citys {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin: 50px 0;
+  width: 100%;
+  max-width: 1500px;
+  justify-items: center;
+}
+
+.citys img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.citys img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 1024px) {
+  .citys img {
+    height: 300px;
+  }
+
+  .gallery h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .popular {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .popular img,
+  .gallery-video {
+    max-width: 90%;
+  }
+
+  .citys {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+
+  .citys img {
+    height: 250px;
+  }
+}
+
+@media (max-width: 415px) {
+  .gallery {
+    padding: 40px 10px;
+  }
+
+  .gallery h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .popular img,
+  .gallery-video {
+    max-width: 100%;
+  }
+
+  .citys {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .citys img {
+    height: 220px;
+  }
+}

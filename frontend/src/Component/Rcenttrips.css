@@ -1,0 +1,118 @@
+.recent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 80px 20px;
+  background-color: #f8f8f8;
+}
+
+.recent h1 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #333;
+  text-align: center;
+}
+
+.customer {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 40px 0;
+}
+
+.recent-column {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  justify-items: center;
+}
+
+/* 🧳 Trip Card */
+.trips {
+  width: 380px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #fff;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.trips:hover {
+  transform: scale(1.03) translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+/* Trip Image */
+.trips img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.4s ease;
+}
+
+.trips:hover img {
+  transform: scale(1.05);
+}
+
+/* 🧑‍🤝‍🧑 Customer Image */
+.persons {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin: 10px;
+  object-fit: cover;
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 768px) {
+  .recent h1 {
+    font-size: 28px;
+  }
+
+  .recent-column {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .trips {
+    width: 300px;
+  }
+}
+
+@media (max-width: 420px) {
+  .recent {
+    padding: 50px 10px;
+  }
+
+  .recent h1 {
+    font-size: 22px;
+  }
+
+  .recent-column {
+    grid-template-columns: 1fr;
+  }
+
+  .trips {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .persons {
+    width: 35px;
+    height: 35px;
+  }
+
+  .customer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .pic {
+    width: 100%;
+    height: auto;
+  }
+}

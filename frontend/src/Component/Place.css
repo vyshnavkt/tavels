@@ -1,0 +1,115 @@
+/* 🎞️ Image Slider */
+.slider {
+  display: flex;
+  gap: 15px;
+  margin-top: 50px;
+  overflow: hidden;
+  white-space: nowrap;
+  animation: move 20s linear infinite;
+}
+
+/* Smoother scrolling effect */
+@keyframes move {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Images inside slider */
+.slider img {
+  width: 300px;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.slider img:hover {
+  transform: scale(1.05);
+}
+
+/* 💬 About Section */
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, skyblue, deepskyblue);
+  color: white;
+  margin: 60px 100px;
+  padding: 30px 50px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.abouts {
+  text-align: left;
+}
+
+.abouts h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.abouts p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+/* 📱 Responsive Styles */
+@media (max-width: 768px) {
+  .slider {
+    gap: 8px;
+    animation: move 15s linear infinite;
+  }
+
+  .slider img {
+    width: 220px;
+    height: 150px;
+  }
+
+  .about {
+    flex-direction: column;
+    text-align: center;
+    margin: 40px 20px;
+    padding: 20px;
+  }
+
+  .abouts h1 {
+    font-size: 28px;
+  }
+
+  .abouts p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 415px) {
+  .slider {
+    gap: 5px;
+    margin-top: 30px;
+  }
+
+  .slider img {
+    width: 180px;
+    height: 120px;
+  }
+
+  .about {
+    flex-direction: column;
+    margin: 20px 10px;
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  .abouts h1 {
+    font-size: 22px;
+  }
+
+  .abouts p {
+    font-size: 12px;
+  }
+}
